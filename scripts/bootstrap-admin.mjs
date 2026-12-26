@@ -61,7 +61,7 @@ async function main() {
 
     if (!user) {
       console.error(
-        `No account found for ${email}. Sign up at /auth/signup and confirm the email first.`,
+        `No account found for ${email}. Sign up at /auth/sign-up and confirm the email first.`,
       );
       process.exitCode = 1;
       return;

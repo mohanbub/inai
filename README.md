@@ -206,6 +206,8 @@ Covered behaviours include: users cannot read another user's private request (RL
 5. Optional: set `PAYMENT_*` variables and `DEMO_SEED_PASSWORD` in Vercel project settings.
 6. Deploy. The MVP runs on Vercel serverless/edge with Supabase as the backend; no other services are required.
 
+For the full go-live sequence — demo-data purge, first real admin, Supabase auth/URL/SMTP settings, production smoke tests and the fundraising activation gate — use **[docs/LAUNCH_CHECKLIST.md](docs/LAUNCH_CHECKLIST.md)**.
+
 ---
 
 ## 9. Roadmap hooks

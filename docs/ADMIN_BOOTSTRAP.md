@@ -39,7 +39,7 @@ RPC enforces the rules.
 
 ## Step 1 — Create the real account through the site
 
-1. Open the production site → **Sign up** (`/auth/signup`).
+1. Open the production site → **Sign up** (`/auth/sign-up`).
 2. Use an email on the organisation's own domain that is monitored by the
    person who will be the primary admin (for example
    `admin@yourorg.org`) — not a personal throwaway address.
