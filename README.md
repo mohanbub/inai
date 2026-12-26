@@ -1,48 +1,38 @@
 # INAI — Connecting People. Creating Impact.
 
-INAI is a community support and social-impact technology platform for Tamil Nadu, piloting in
-**Tiruvannamalai**. It connects people who need support with neighbours, volunteers, verified NGOs,
-donors, and community organizations — with verified initiatives and transparent progress reporting.
+Static HTML/CSS/JS community support and social-impact platform for Tamil Nadu, piloting in
+**Tiruvannamalai**. Published on GitHub Pages from `index.html` (no build step, no framework runtime).
 
 ## Features
-- **Public website**: Home, About, Explore Initiatives (filter/search), How It Works, Volunteer,
-  Verified Organizations, Transparency, Contact — in **English and Tamil**.
-- **Accounts & dashboards**: Secure registration/login, role-based dashboards, editable profiles.
-- **Support requests**: Education, community, emergency, accessibility, and basic-needs requests
-  with urgency, district, and three privacy levels. Public listings strip sensitive fields.
+- **Public website**: `index.html` (Home), About, Explore Initiatives (filter/search + details),
+  How It Works, Volunteer, Verified Organizations, Transparency, Contact — in **English and Tamil**.
+- **Authentication & dashboards**: Supabase Auth when configured; localStorage demo mode otherwise.
+  Role-based dashboards for residents, volunteers, organizations, and administrators.
+- **Support requests**: Education, community, emergency, accessibility, and basic-needs requests with
+  urgency, district, and three privacy levels. Public listings strip sensitive fields.
 - **Volunteer network**: Application with interests, availability, and skills; admin review.
-- **Organization portal**: Profile creation, verification workflow, initiative proposals, progress reports.
-- **Admin dashboard**: User/role management, request triage, organization verification, initiative
-  approval, volunteer review, impact reports, and audit logs.
-- **Transparency**: Public approved initiatives, admin-verified progress updates, published impact reports.
-- **Financial readiness**: Donation/payment collection intentionally disabled pending legal & financial review.
+- **Organization portal**: Profile, verification workflow, initiative proposals, progress reports.
+- **Admin dashboard**: User roles, request triage, organization verification, initiative approval,
+  volunteer review, impact reports, and audit logs.
+- **Transparency**: Public approved initiatives, admin-verified progress updates, impact reports.
+- **Financial readiness**: Donations and payment collection are disabled pending legal review.
 
-## Get started
+## Run locally
 ```bash
-npm install
-cp .env.example .env.local
-npm run dev
+npm run serve        # http://localhost:3000
+npm test             # Node built-in test runner (no dependencies)
 ```
+Or open `index.html` directly in a browser — demo mode works without any server.
 
-Without Supabase credentials, INAI runs in **local mode** using a file-backed JSON store in
-`.data/store.json` with scrypt password hashing and HMAC-signed session cookies. Seed accounts:
+## Connect Supabase
+Edit `assets/config.js` and set `supabaseUrl` and `supabaseAnonKey`, then apply
+`supabase/migrations/20260101000000_init.sql` to your Supabase project. All data access is
+protected by PostgreSQL Row Level Security; the anon key is safe in client-side code.
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@local.inai` | `Admin@12345` |
-| Organization | `org@local.inai` | `Org@12345` |
-| Volunteer | `volunteer@local.inai` | `Volunteer@12345` |
-| Resident | `resident@local.inai` | `Resident@12345` |
+Demo seed accounts (localStorage mode only): `admin@local.inai` / `Admin@12345`,
+`org@local.inai` / `Org@12345`, `volunteer@local.inai` / `Volunteer@12345`,
+`resident@local.inai` / `Resident@12345`.
 
-To use hosted Supabase, set `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, and
-`SUPABASE_SERVICE_ROLE_KEY`, then apply `supabase/migrations/` (see `DATABASE.md`).
-
-## Quality checks
-```bash
-npm run typecheck
-npm run lint
-npm test
-npm run build
-```
-
-See `ARCHITECTURE.md`, `SECURITY.md`, `DATABASE.md`, and `DEPLOYMENT.md` for details.
+## GitHub Pages
+`.nojekyll` is present and all links are relative, so enabling Pages on the `main` branch root
+serves the site at `https://mohanbub.github.io/inai/`. See `DEPLOYMENT.md`.
