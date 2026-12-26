@@ -2,8 +2,8 @@
 
 import { useActionState } from "react";
 import { signUpAction } from "@/app/actions/auth";
-import { FormAlert } from "@/components/annai/form-alert";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FormAlert } from "@/components/inai/form-alert";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { useI18n } from "@/components/i18n-provider";
 import {
   Field,

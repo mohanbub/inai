@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
-import { CategoryIcon } from "@/components/annai/category-icon";
+import { CategoryIcon } from "@/components/inai/category-icon";
 import {
   formatINR,
   pick,

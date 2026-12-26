@@ -1,5 +1,5 @@
 export const en = {
-  "app.name": "ANNAI",
+  "app.name": "INAI",
   "app.tagline": "Technology for Community. Impact for Everyone.",
 
   "common.loading": "Loading…",
@@ -48,42 +48,42 @@ export const en = {
   "home.hero.eyebrow": "Tiruvannamalai pilot · Tamil Nadu",
   "home.hero.title": "Technology for Community. Impact for Everyone.",
   "home.hero.body":
-    "ANNAI connects people who need community assistance with individuals and organisations ready to support them — and keeps every step on the record.",
+    "INAI connects people who need community assistance with individuals and organisations ready to support them — and keeps every step on the record.",
   "home.hero.primary": "Explore initiatives",
   "home.hero.secondary": "Request support",
   "home.hero.ledgerTitle": "Public noticeboard",
-  "home.hero.ledgerHint": "The newest initiatives published on ANNAI.",
+  "home.hero.ledgerHint": "The newest initiatives published on INAI.",
   "home.hero.ledgerEmpty": "No initiatives are published yet. Check back soon.",
   "home.hero.ledgerViewAll": "All initiatives",
-  "home.mission.eyebrow": "Why ANNAI exists",
+  "home.mission.eyebrow": "Why INAI exists",
   "home.mission.title": "Community support, recorded in the open.",
   "home.mission.body1":
     "In many towns help moves quietly — a neighbour contributes, a local group organises, a family receives support. What is missing is a shared record everyone can trust.",
   "home.mission.body2":
-    "ANNAI gives every request, initiative and verified contribution a clear record. Organisations submit initiatives, the ANNAI team verifies them, and published reports show how support was used.",
+    "INAI gives every request, initiative and verified contribution a clear record. Organisations submit initiatives, the INAI team verifies them, and published reports show how support was used.",
   "home.categories.eyebrow": "Support categories",
-  "home.categories.title": "Where ANNAI can help",
+  "home.categories.title": "Where INAI can help",
   "home.categories.body": "Requests and initiatives are organised by the kind of support involved.",
   "home.featured.eyebrow": "Featured initiatives",
-  "home.featured.title": "Initiatives open on ANNAI",
+  "home.featured.title": "Initiatives open on INAI",
   "home.featured.body":
     "Each initiative is reviewed before it appears here. Initiatives marked as demo are sample records for development.",
   "home.featured.empty": "No initiatives have been published yet.",
-  "home.how.eyebrow": "How ANNAI works",
+  "home.how.eyebrow": "How INAI works",
   "home.how.title": "Three steps, one shared record",
   "home.how.step1.title": "Submit",
   "home.how.step1.body":
     "A person raises a support request, or a verified organisation submits an initiative for review.",
   "home.how.step2.title": "Verify",
   "home.how.step2.body":
-    "The ANNAI team reviews every submission before it is published. Nothing appears publicly until it is approved.",
+    "The INAI team reviews every submission before it is published. Nothing appears publicly until it is approved.",
   "home.how.step3.title": "Track",
   "home.how.step3.body":
     "Requests, contributions and published reports stay visible so supporters can follow what happened.",
   "home.transparency.eyebrow": "Transparency",
   "home.transparency.title": "Every record can be checked.",
   "home.transparency.body":
-    "ANNAI publishes transparency and utilisation reports, and verifies a contribution only once payment or an approved record confirms it. Public fundraising is not active yet — the donation area explains the process and accepts non-transactional pledges only.",
+    "INAI publishes transparency and utilisation reports, and verifies a contribution only once payment or an approved record confirms it. Public fundraising is not active yet — the donation area explains the process and accepts non-transactional pledges only.",
   "home.transparency.cta": "Open the transparency page",
   "home.transparency.statInitiatives": "Published initiatives",
   "home.transparency.statOrganisations": "Verified organisations",
@@ -94,9 +94,9 @@ export const en = {
   "home.cta.support": "Request support",
   "home.cta.initiatives": "Explore initiatives",
 
-  "about.title": "About ANNAI",
+  "about.title": "About INAI",
   "about.lede":
-    "ANNAI is a social enterprise piloting in Tiruvannamalai, built to make community support transparent and easy to join.",
+    "INAI is a social enterprise piloting in Tiruvannamalai, built to make community support transparent and easy to join.",
   "about.vision.title": "Vision",
   "about.vision.body":
     "A Tamil Nadu where every act of community support is easy to give, easy to find and easy to trust.",
@@ -110,7 +110,7 @@ export const en = {
   "about.objectives.4": "Build a reusable digital foundation that can expand across Tamil Nadu.",
   "about.model.title": "Social enterprise model",
   "about.model.body":
-    "ANNAI is a hybrid social enterprise: impact first, with sustainable revenue so the platform can keep running. During the MVP no public fundraising takes place. Once the legal structure, eligibility, payment arrangements and applicable Indian donation regulations have been reviewed, verified initiatives will be able to accept contributions through a configured payment gateway.",
+    "INAI is a hybrid social enterprise: impact first, with sustainable revenue so the platform can keep running. During the MVP no public fundraising takes place. Once the legal structure, eligibility, payment arrangements and applicable Indian donation regulations have been reviewed, verified initiatives will be able to accept contributions through a configured payment gateway.",
   "about.model.point1": "Pilot location: Tiruvannamalai district, Tamil Nadu.",
   "about.model.point2": "Target market: the whole of Tamil Nadu.",
   "about.model.point3": "Participants: residents, donors, NGOs, CSR teams and institutional partners.",
@@ -118,8 +118,8 @@ export const en = {
   "about.funding.body":
     "The pilot is designed around a ₹2–5 lakh starting budget for verification, technology and field coordination.",
   "about.cta.title": "Follow the pilot",
-  "about.cta.body": "Explore initiatives to see what ANNAI is working on, or get in touch with the team.",
-  "about.cta.contact": "Contact ANNAI",
+  "about.cta.body": "Explore initiatives to see what INAI is working on, or get in touch with the team.",
+  "about.cta.contact": "Contact INAI",
 
   "initiatives.title": "Explore initiatives",
   "initiatives.lede":
@@ -160,7 +160,7 @@ export const en = {
 
   "request.title": "Request support",
   "request.lede":
-    "Tell us what is needed. The ANNAI team reviews every request before any action is taken and updates the status in your dashboard.",
+    "Tell us what is needed. The INAI team reviews every request before any action is taken and updates the status in your dashboard.",
   "request.section.person": "Your details",
   "request.section.need": "The support needed",
   "request.section.documents": "Supporting documents",
@@ -179,7 +179,7 @@ export const en = {
   "request.document": "Supporting document",
   "request.documentHint": "Optional. PDF, PNG, JPG or WebP, up to 5 MB.",
   "request.consentLabel":
-    "I confirm this information is accurate and consent to ANNAI reviewing it to assess my request.",
+    "I confirm this information is accurate and consent to INAI reviewing it to assess my request.",
   "request.submit": "Submit request",
   "request.success.title": "Request received",
   "request.success.body": "Your reference code is {code}. You can follow progress under My requests.",
@@ -188,14 +188,14 @@ export const en = {
   "request.another": "Submit another request",
 
   "donate.title": "Support an initiative",
-  "donate.lede": "Understand how contributions work on ANNAI and see which initiatives are open for support.",
+  "donate.lede": "Understand how contributions work on INAI and see which initiatives are open for support.",
   "donate.notice.title": "Public fundraising is not active yet",
   "donate.notice.body":
-    "ANNAI is completing its legal review, eligibility checks and payment arrangements. Until that is finished this page only explains the process. You can record a non-transactional pledge of interest — no money is collected and no card details are ever stored.",
+    "INAI is completing its legal review, eligibility checks and payment arrangements. Until that is finished this page only explains the process. You can record a non-transactional pledge of interest — no money is collected and no card details are ever stored.",
   "donate.how.title": "How a contribution will work",
   "donate.how.step1": "A verified organisation publishes an eligible initiative.",
-  "donate.how.step2": "A donor chooses an amount on the payment gateway. ANNAI never stores card details.",
-  "donate.how.step3": "ANNAI verifies the signed payment notification on the server.",
+  "donate.how.step2": "A donor chooses an amount on the payment gateway. INAI never stores card details.",
+  "donate.how.step3": "INAI verifies the signed payment notification on the server.",
   "donate.how.step4": "The verified contribution is recorded in the transparency ledger and appears in reports.",
   "donate.eligible.title": "Initiatives open for support",
   "donate.eligible.empty": "No initiative is accepting support yet.",
@@ -216,14 +216,14 @@ export const en = {
   "donate.pledge.cancel": "Close",
   "donate.min": "Minimum ₹100, maximum ₹10,00,000.",
 
-  "contact.title": "Contact ANNAI",
+  "contact.title": "Contact INAI",
   "contact.lede": "Questions about the pilot, partnerships or a request? Send a message and the team will reply.",
   "contact.form.name": "Your name",
   "contact.form.email": "Email address",
   "contact.form.subject": "Subject",
   "contact.form.message": "Message",
   "contact.form.submit": "Send message",
-  "contact.form.success": "Thank you — your message has been sent to the ANNAI team.",
+  "contact.form.success": "Thank you — your message has been sent to the INAI team.",
   "contact.info.title": "Support information",
   "contact.info.email": "Email",
   "contact.info.phone": "Phone",
@@ -231,16 +231,16 @@ export const en = {
   "contact.faq.title": "Frequently asked questions",
   "contact.faq.q1": "Who can request support?",
   "contact.faq.a1":
-    "Anyone in the pilot area can create an account and submit a support request. Each request is reviewed by the ANNAI team before it moves forward.",
+    "Anyone in the pilot area can create an account and submit a support request. Each request is reviewed by the INAI team before it moves forward.",
   "contact.faq.q2": "Who can submit an initiative?",
   "contact.faq.a2":
-    "Registered organisations with a verified ANNAI profile can submit initiatives. Every initiative is reviewed before it is published.",
+    "Registered organisations with a verified INAI profile can submit initiatives. Every initiative is reviewed before it is published.",
   "contact.faq.q3": "Can I donate right now?",
   "contact.faq.a3":
-    "Not yet. Public fundraising begins only after ANNAI's legal and payment review is complete. You can record a non-transactional pledge to show interest.",
+    "Not yet. Public fundraising begins only after INAI's legal and payment review is complete. You can record a non-transactional pledge to show interest.",
   "contact.faq.q4": "How is my information protected?",
   "contact.faq.a4":
-    "Your request is visible only to you and the ANNAI review team. Supporting documents are stored privately and opened only by authorised accounts.",
+    "Your request is visible only to you and the INAI review team. Supporting documents are stored privately and opened only by authorised accounts.",
 
   "transparency.title": "Transparency",
   "transparency.lede": "Published reports, initiative progress and verified contribution records — in one place.",
@@ -262,12 +262,12 @@ export const en = {
   "transparency.records.verified": "Verified amount",
   "transparency.records.goal": "Goal",
 
-  "auth.login.title": "Sign in to ANNAI",
+  "auth.login.title": "Sign in to INAI",
   "auth.login.lede": "Access your requests, contributions and saved initiatives.",
   "auth.login.submit": "Sign in",
-  "auth.login.noAccount": "New to ANNAI?",
+  "auth.login.noAccount": "New to INAI?",
   "auth.login.create": "Create an account",
-  "auth.signup.title": "Create your ANNAI account",
+  "auth.signup.title": "Create your INAI account",
   "auth.signup.lede": "One account lets you request support, save initiatives and follow contributions.",
   "auth.signup.name": "Full name",
   "auth.signup.passwordHint": "At least 8 characters.",
@@ -276,7 +276,7 @@ export const en = {
   "auth.signup.signIn": "Sign in",
   "auth.signup.success.title": "Check your email",
   "auth.signup.success.body":
-    "We sent a confirmation link to your email address. Open it to activate your ANNAI account.",
+    "We sent a confirmation link to your email address. Open it to activate your INAI account.",
   "auth.signup.success.cta": "Back to sign in",
   "auth.email": "Email address",
   "auth.password": "Password",
@@ -315,7 +315,7 @@ export const en = {
   "dashboard.section.organisation": "Organisation",
   "dashboard.section.admin": "Administration",
 
-  "overview.lede": "A summary of your activity on ANNAI.",
+  "overview.lede": "A summary of your activity on INAI.",
   "overview.openRequests": "Open requests",
   "overview.saved": "Saved initiatives",
   "overview.donations": "Contribution records",
@@ -339,7 +339,7 @@ export const en = {
   "profile.email": "Email",
   "profile.role": "Account role",
   "profile.saved": "Profile updated.",
-  "profile.roleNote": "Roles are managed by ANNAI administrators and cannot be changed here.",
+  "profile.roleNote": "Roles are managed by INAI administrators and cannot be changed here.",
 
   "requests.title": "My support requests",
   "requests.lede": "Track every request you have submitted.",
@@ -350,13 +350,13 @@ export const en = {
   "requests.notes": "Reviewer notes",
 
   "donations.title": "My contributions",
-  "donations.lede": "Contributions you pledged or that were verified through ANNAI.",
+  "donations.lede": "Contributions you pledged or that were verified through INAI.",
   "donations.empty": "You have not recorded any contributions yet.",
   "donations.explore": "Explore initiatives",
   "donations.initiative": "Initiative",
   "donations.reference": "Reference",
   "donations.statusNote":
-    "A pledged contribution is not a payment. It becomes verified only after ANNAI confirms the payment or an approved record.",
+    "A pledged contribution is not a payment. It becomes verified only after INAI confirms the payment or an approved record.",
 
   "saved.title": "Saved initiatives",
   "saved.lede": "Initiatives you want to follow.",
@@ -373,7 +373,7 @@ export const en = {
   "org.title": "Organisation profile",
   "org.lede": "A verified organisation profile lets you submit initiatives for review.",
   "org.register.title": "Register your organisation",
-  "org.register.lede": "Tell us who you are. The ANNAI team verifies each organisation before it can submit initiatives.",
+  "org.register.lede": "Tell us who you are. The INAI team verifies each organisation before it can submit initiatives.",
   "org.name": "Organisation name",
   "org.registration": "Registration number",
   "org.website": "Website",
@@ -388,9 +388,9 @@ export const en = {
   "org.status.verified": "Verified",
   "org.status.suspended": "Suspended",
   "org.statusNote.pending":
-    "The ANNAI team is reviewing your organisation. Initiatives can be submitted once your profile is verified.",
+    "The INAI team is reviewing your organisation. Initiatives can be submitted once your profile is verified.",
   "org.statusNote.verified": "Your organisation is verified. You can submit initiatives for review.",
-  "org.statusNote.suspended": "Your organisation is suspended. Contact ANNAI for help.",
+  "org.statusNote.suspended": "Your organisation is suspended. Contact INAI for help.",
   "org.save": "Save organisation profile",
   "org.saved": "Organisation profile updated.",
   "org.verifiedOn": "Verified on {date}",
@@ -399,7 +399,7 @@ export const en = {
   "org.documents.upload": "Upload document",
   "org.documents.none": "No documents uploaded.",
   "org.initiative.title": "Submit an initiative",
-  "org.initiative.lede": "Initiatives are reviewed by ANNAI before they are published. You can track the review status below.",
+  "org.initiative.lede": "Initiatives are reviewed by INAI before they are published. You can track the review status below.",
   "org.initiative.name": "Initiative title (English)",
   "org.initiative.nameTa": "Initiative title (Tamil)",
   "org.initiative.summary": "Summary (English)",
@@ -530,8 +530,8 @@ export const en = {
   "footer.explore": "Explore",
   "footer.participate": "Participate",
   "footer.legal":
-    "ANNAI is a social enterprise pilot. Public fundraising is not yet active. Demo records are labelled throughout the platform.",
-  "footer.rights": "© {year} ANNAI. All rights reserved.",
+    "INAI is a social enterprise pilot. Public fundraising is not yet active. Demo records are labelled throughout the platform.",
+  "footer.rights": "© {year} INAI. All rights reserved.",
   "footer.disclaimer":
     "No card details are ever stored. Contributions are marked verified only after server-side payment confirmation or an approved record.",
 

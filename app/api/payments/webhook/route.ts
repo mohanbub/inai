@@ -40,7 +40,7 @@ export async function POST(request: Request) {
 
   const signature =
     request.headers.get(config.signatureHeader) ??
-    request.headers.get("x-annai-signature");
+    request.headers.get("x-inai-signature");
 
   if (!verifyWebhookSignature(raw, signature, config.webhookSecret)) {
     console.log("[v0] payment webhook rejected: signature mismatch");

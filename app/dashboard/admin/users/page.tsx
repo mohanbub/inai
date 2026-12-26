@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { setUserRoleForm } from "@/app/actions/admin";
-import { FlashBanner } from "@/components/annai/flash-banner";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FlashBanner } from "@/components/inai/flash-banner";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { DashboardHeading } from "@/components/dashboard/ui";
 import {
   Table,

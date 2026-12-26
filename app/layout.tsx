@@ -19,16 +19,16 @@ const tamilFont = Noto_Sans_Tamil({
   weight: ["400", "500", "600", "700"],
 });
 
-const title = "ANNAI — Technology for Community. Impact for Everyone.";
+const title = "INAI — Technology for Community. Impact for Everyone.";
 const description =
-  "ANNAI connects people who need community assistance with individuals and organisations ready to support them across Tamil Nadu — with verified initiatives and a public record of every contribution.";
+  "INAI connects people who need community assistance with individuals and organisations ready to support them across Tamil Nadu — with verified initiatives and a public record of every contribution.";
 
 export const metadata: Metadata = {
-  title: { default: title, template: "%s · ANNAI" },
+  title: { default: title, template: "%s · INAI" },
   description,
-  applicationName: "ANNAI",
+  applicationName: "INAI",
   keywords: [
-    "ANNAI",
+    "INAI",
     "community support",
     "Tamil Nadu",
     "Tiruvannamalai",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    siteName: "ANNAI",
+    siteName: "INAI",
     type: "website",
     locale: "en_IN",
   },

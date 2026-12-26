@@ -13,11 +13,11 @@ export function Logo({
   return (
     <Link
       href={href}
-      aria-label="ANNAI home"
+      aria-label="INAI home"
       className={cn("group inline-flex items-center gap-2", className)}
     >
       <span className="font-heading text-[1.35rem] leading-none font-extrabold tracking-tight text-primary">
-        ANNAI
+        INAI
       </span>
       <span
         aria-hidden="true"
@@ -25,7 +25,7 @@ export function Logo({
       />
       {showTamil ? (
         <span className="sr-only" lang="ta">
-          அன்னை
+          இணை
         </span>
       ) : null}
     </Link>

@@ -2,8 +2,8 @@
 
 import { useActionState } from "react";
 import { Upload } from "lucide-react";
-import { FormAlert } from "@/components/annai/form-alert";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FormAlert } from "@/components/inai/form-alert";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { useI18n } from "@/components/i18n-provider";
 import { Field, FieldDescription, FieldError, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";

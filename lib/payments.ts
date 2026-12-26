@@ -3,7 +3,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 /**
  * Provider-agnostic payment architecture.
  *
- * ANNAI never stores card data. A payment gateway is configured entirely
+ * INAI never stores card data. A payment gateway is configured entirely
  * through environment variables, and a contribution only becomes `verified`
  * when this server verifies a signed payment notification and the database's
  * `record_verified_donation` checks amount + currency against the stored
@@ -11,7 +11,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
  */
 
 const MIN_SECRET_LENGTH = 16;
-const DEFAULT_SIGNATURE_HEADER = "x-annai-signature";
+const DEFAULT_SIGNATURE_HEADER = "x-inai-signature";
 
 export type PaymentConfig = {
   provider: string;

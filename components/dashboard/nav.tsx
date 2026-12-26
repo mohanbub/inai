@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { useI18n } from "@/components/i18n-provider";
-import { Logo } from "@/components/annai/logo";
+import { Logo } from "@/components/inai/logo";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -111,7 +111,7 @@ export function DashboardMobileHeader({
         </SheetTrigger>
         <SheetContent side="right" className="w-[85vw] max-w-sm gap-0 p-0">
           <SheetHeader className="border-b border-border px-5 py-4">
-            <SheetTitle className="text-left font-heading text-lg text-primary">ANNAI</SheetTitle>
+            <SheetTitle className="text-left font-heading text-lg text-primary">INAI</SheetTitle>
             <SheetDescription className="text-left text-sm text-muted-foreground">
               {t("dashboard.title")}
             </SheetDescription>

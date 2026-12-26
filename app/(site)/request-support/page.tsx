@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Clock, ShieldCheck } from "lucide-react";
-import { PageHeader } from "@/components/annai/page-header";
+import { PageHeader } from "@/components/inai/page-header";
 import { SupportRequestForm } from "@/components/forms/support-request-form";
 import { Button } from "@/components/ui/button";
 import { requireUser } from "@/lib/auth";
@@ -11,7 +11,7 @@ import { listCategories } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Request support",
   description:
-    "Submit a community assistance request to ANNAI. Every request is reviewed by the ANNAI team and tracked in your dashboard.",
+    "Submit a community assistance request to INAI. Every request is reviewed by the INAI team and tracked in your dashboard.",
 };
 
 export default async function RequestSupportPage() {

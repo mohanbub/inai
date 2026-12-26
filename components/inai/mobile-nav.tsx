@@ -5,8 +5,8 @@ import Link from "next/link";
 import { LogOut, Menu } from "lucide-react";
 import { signOutAction } from "@/app/actions/auth";
 import { useI18n } from "@/components/i18n-provider";
-import { LocaleSwitcher } from "@/components/annai/locale-switcher";
-import { NavLinks, type NavLink } from "@/components/annai/nav-links";
+import { LocaleSwitcher } from "@/components/inai/locale-switcher";
+import { NavLinks, type NavLink } from "@/components/inai/nav-links";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -41,7 +41,7 @@ export function MobileNav({
       </SheetTrigger>
       <SheetContent side="right" className="w-[85vw] max-w-sm gap-0 p-0">
         <SheetHeader className="border-b border-border px-5 py-4">
-          <SheetTitle className="font-heading text-left text-lg text-primary">ANNAI</SheetTitle>
+          <SheetTitle className="font-heading text-left text-lg text-primary">INAI</SheetTitle>
           <SheetDescription className="text-left text-sm text-muted-foreground">
             {t("app.tagline")}
           </SheetDescription>

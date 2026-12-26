@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { decideOrganizationForm } from "@/app/actions/admin";
-import { FlashBanner } from "@/components/annai/flash-banner";
-import { StatusBadge } from "@/components/annai/status-badge";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FlashBanner } from "@/components/inai/flash-banner";
+import { StatusBadge } from "@/components/inai/status-badge";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { DashboardHeading, EmptyState } from "@/components/dashboard/ui";
 import { requireAdmin } from "@/lib/auth";
 import { formatDate, getI18n, type TranslationKey } from "@/lib/i18n";

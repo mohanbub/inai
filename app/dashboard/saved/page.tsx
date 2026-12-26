@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BookmarkX } from "lucide-react";
 import { removeSavedInitiative } from "@/app/actions/saved";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { DashboardHeading, EmptyState } from "@/components/dashboard/ui";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";

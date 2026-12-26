@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Logo } from "@/components/annai/logo";
+import { Logo } from "@/components/inai/logo";
 import { getI18n } from "@/lib/i18n";
 
 export default async function AuthLayout({ children }: { children: React.ReactNode }) {

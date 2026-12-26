@@ -2,8 +2,8 @@
 
 import { useActionState } from "react";
 import { submitSupportRequest } from "@/app/actions/support";
-import { FormAlert } from "@/components/annai/form-alert";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FormAlert } from "@/components/inai/form-alert";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { useI18n } from "@/components/i18n-provider";
 import { Checkbox } from "@/components/ui/checkbox";
 import {

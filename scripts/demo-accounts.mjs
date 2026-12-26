@@ -3,25 +3,25 @@
 export const DEMO_USERS = [
   {
     key: "admin",
-    email: "admin@annai-demo.org",
-    full_name: "ANNAI Demo Admin",
+    email: "admin@inai-demo.org",
+    full_name: "INAI Demo Admin",
     role: "admin",
   },
   {
     key: "org1",
-    email: "org1@annai-demo.org",
+    email: "org1@inai-demo.org",
     full_name: "Meenakshi Trust Coordinator",
     role: "organization",
   },
   {
     key: "org2",
-    email: "org2@annai-demo.org",
+    email: "org2@inai-demo.org",
     full_name: "Annamalai Collective Coordinator",
     role: "organization",
   },
   {
     key: "user",
-    email: "user@annai-demo.org",
+    email: "user@inai-demo.org",
     full_name: "Kavin Raj (Demo)",
     role: "user",
   },

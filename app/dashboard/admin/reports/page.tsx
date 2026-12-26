@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { reportStatusForm } from "@/app/actions/admin";
-import { FlashBanner } from "@/components/annai/flash-banner";
-import { StatusBadge } from "@/components/annai/status-badge";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FlashBanner } from "@/components/inai/flash-banner";
+import { StatusBadge } from "@/components/inai/status-badge";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { DashboardHeading, EmptyState, Panel } from "@/components/dashboard/ui";
 import { ReportForm } from "@/components/forms/report-form";
 import { requireAdmin } from "@/lib/auth";

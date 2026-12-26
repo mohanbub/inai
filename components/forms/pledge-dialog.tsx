@@ -3,8 +3,8 @@
 import { useActionState, useState } from "react";
 import { HandCoins } from "lucide-react";
 import { createPledgeAction } from "@/app/actions/donations";
-import { FormAlert } from "@/components/annai/form-alert";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { FormAlert } from "@/components/inai/form-alert";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { useI18n } from "@/components/i18n-provider";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";

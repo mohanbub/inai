@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Info, MapPin, ShieldCheck } from "lucide-react";
-import { PageHeader } from "@/components/annai/page-header";
+import { PageHeader } from "@/components/inai/page-header";
 import { PledgeDialog } from "@/components/forms/pledge-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: "Support an initiative",
   description:
-    "Understand how contributions will work on ANNAI and see which verified initiatives are open for support in Tamil Nadu.",
+    "Understand how contributions will work on INAI and see which verified initiatives are open for support in Tamil Nadu.",
 };
 
 export default async function DonatePage() {

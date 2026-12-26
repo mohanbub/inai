@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { PageHeader } from "@/components/annai/page-header";
+import { PageHeader } from "@/components/inai/page-header";
 import { ContactForm } from "@/components/forms/contact-form";
 import { getI18n } from "@/lib/i18n";
 import { getPlatformSettings } from "@/lib/queries";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
-  title: "Contact ANNAI",
+  title: "Contact INAI",
   description:
-    "Questions about the ANNAI pilot, partnerships or a support request? Contact the team in Tiruvannamalai, Tamil Nadu.",
+    "Questions about the INAI pilot, partnerships or a support request? Contact the team in Tiruvannamalai, Tamil Nadu.",
 };
 
 export default async function ContactPage() {
@@ -17,12 +17,12 @@ export default async function ContactPage() {
   const supabase = await createClient();
   const settings = await getPlatformSettings(supabase);
 
-  const email = typeof settings.contact_email === "string" ? settings.contact_email : "hello@annai.org";
+  const email = typeof settings.contact_email === "string" ? settings.contact_email : "hello@inai.org";
   const phone = typeof settings.contact_phone === "string" ? settings.contact_phone : "";
   const address =
     typeof settings.contact_address === "string"
       ? settings.contact_address
-      : "ANNAI Pilot Office, Tiruvannamalai, Tamil Nadu 606601";
+      : "INAI Pilot Office, Tiruvannamalai, Tamil Nadu 606601";
 
   const faqs = [
     { q: t("contact.faq.q1"), a: t("contact.faq.a1") },

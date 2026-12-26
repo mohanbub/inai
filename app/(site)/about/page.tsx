@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Eye, Target } from "lucide-react";
-import { PageHeader } from "@/components/annai/page-header";
+import { PageHeader } from "@/components/inai/page-header";
 import { Button } from "@/components/ui/button";
 import { getI18n } from "@/lib/i18n";
 
 export const metadata: Metadata = {
-  title: "About ANNAI",
+  title: "About INAI",
   description:
-    "ANNAI is a social enterprise piloting in Tiruvannamalai, Tamil Nadu — connecting community assistance requests with verified initiatives and transparent reporting.",
+    "INAI is a social enterprise piloting in Tiruvannamalai, Tamil Nadu — connecting community assistance requests with verified initiatives and transparent reporting.",
 };
 
 export default async function AboutPage() {

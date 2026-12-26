@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { FileText } from "lucide-react";
 import { uploadOrgDocumentAction } from "@/app/actions/organization";
-import { FlashBanner } from "@/components/annai/flash-banner";
-import { StatusBadge } from "@/components/annai/status-badge";
+import { FlashBanner } from "@/components/inai/flash-banner";
+import { StatusBadge } from "@/components/inai/status-badge";
 import { DashboardHeading, EmptyState, Panel } from "@/components/dashboard/ui";
 import { DocumentUploadForm } from "@/components/forms/document-upload-form";
 import { OrganizationForm } from "@/components/forms/organization-form";

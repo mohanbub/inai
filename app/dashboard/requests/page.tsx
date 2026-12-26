@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Plus } from "lucide-react";
-import { FormAlert } from "@/components/annai/form-alert";
-import { StatusBadge } from "@/components/annai/status-badge";
+import { FormAlert } from "@/components/inai/form-alert";
+import { StatusBadge } from "@/components/inai/status-badge";
 import { DashboardHeading, EmptyState } from "@/components/dashboard/ui";
 import { Button } from "@/components/ui/button";
 import { requireUser } from "@/lib/auth";

@@ -23,7 +23,7 @@ if (!SUPABASE_URL || !SERVICE_KEY || !DB_URL) {
 
 const passwordProvided = Boolean(process.env.DEMO_SEED_PASSWORD);
 const password =
-  process.env.DEMO_SEED_PASSWORD ?? `Annai-${randomBytes(6).toString("base64url")}`;
+  process.env.DEMO_SEED_PASSWORD ?? `INAI-${randomBytes(6).toString("base64url")}`;
 
 const parsedUrl = new URL(DB_URL);
 parsedUrl.searchParams.delete("sslmode");
@@ -133,7 +133,7 @@ const INITIATIVES = [
     summary_ta:
       "120 பள்ளி மாணவர்களுக்கான 600 தமிழ் மற்றும் ஆங்கில புத்தகங்கள், படிப்பு மேசைகள் மற்றும் மாலைப் பயிற்சியுடன் கூடிய வாசிப்பு அறை.",
     description_en:
-      "DEMO DATA. The village currently has no reading space for students beyond their classrooms. The initiative sets up a community library with shelving, study desks, lighting and a small collection of Tamil and English books curated with the school's teachers.\n\nGoal: rent a two-room space for 12 months, furnish it, and run evening tuition five days a week for students in classes 6–12. Progress and spending will be reported on the ANNAI transparency page.",
+      "DEMO DATA. The village currently has no reading space for students beyond their classrooms. The initiative sets up a community library with shelving, study desks, lighting and a small collection of Tamil and English books curated with the school's teachers.\n\nGoal: rent a two-room space for 12 months, furnish it, and run evening tuition five days a week for students in classes 6–12. Progress and spending will be reported on the INAI transparency page.",
     description_ta:
       "மாதிரித் தரவு. மாணவர்களுக்கு வகுப்பறையைத் தவிர வாசிப்பு இடம் இல்லை. பள்ளி ஆசிரியர்களுடன் இணைந்து தமிழ் மற்றும் ஆங்கில புத்தகங்களுடன் சமூக நூலகம் அமைக்கப்படுகிறது.\n\nஇலக்கு: 12 மாதங்களுக்கு இரண்டு அறைகள் வாடகை, தளவாடங்கள் மற்றும் 6–12 வகுப்பு மாணவர்களுக்கு வாரத்தில் ஐந்து நாட்கள் மாலைப் பயிற்சி.",
     location_city: "Kilpennathur",
@@ -235,11 +235,11 @@ const INITIATIVES = [
 ];
 
 const VERIFIED_DONATIONS = [
-  { slug: "demo-village-library-kilpennathur", amount: 45000, name: "A. Selvam (Demo)", email: "selvam@annai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1001" },
-  { slug: "demo-village-library-kilpennathur", amount: 25000, name: "Kavitha Sundaram (Demo)", email: "kavitha@annai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1002" },
-  { slug: "demo-mobile-eye-screening-camp", amount: 60000, name: "Sri Raman Traders (Demo)", email: "raman@annai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1003" },
-  { slug: "demo-rainwater-harvesting-village-school", amount: 37500, name: "Anonymous donor (Demo)", email: "anon@annai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1004" },
-  { slug: "demo-tailoring-unit-womens-collective", amount: 50000, name: "Tiruvannamalai CSR Circle (Demo)", email: "csr@annai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1005" },
+  { slug: "demo-village-library-kilpennathur", amount: 45000, name: "A. Selvam (Demo)", email: "selvam@inai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1001" },
+  { slug: "demo-village-library-kilpennathur", amount: 25000, name: "Kavitha Sundaram (Demo)", email: "kavitha@inai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1002" },
+  { slug: "demo-mobile-eye-screening-camp", amount: 60000, name: "Sri Raman Traders (Demo)", email: "raman@inai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1003" },
+  { slug: "demo-rainwater-harvesting-village-school", amount: 37500, name: "Anonymous donor (Demo)", email: "anon@inai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1004" },
+  { slug: "demo-tailoring-unit-womens-collective", amount: 50000, name: "Tiruvannamalai CSR Circle (Demo)", email: "csr@inai-demo.org", gateway: "demo_seed", payment: "DEMO-PAY-1005" },
 ];
 
 const REPORTS = [
@@ -490,7 +490,7 @@ async function seedDonations(client, initiativeIds, user) {
       await client.query(
         `insert into public.donations
            (initiative_id, donor_id, donor_name, donor_email, donor_type, amount, status, payment_gateway, is_demo, notes)
-         values ($1, $2, 'Kavin Raj (Demo)', 'user@annai-demo.org', 'individual', 2500, 'pledged', 'none', true,
+         values ($1, $2, 'Kavin Raj (Demo)', 'user@inai-demo.org', 'individual', 2500, 'pledged', 'none', true,
                  'DEMO DATA — non-transactional pledge. No payment has been collected.')`,
         [pledgeInitiative, user.id],
       );
@@ -543,7 +543,7 @@ async function seedSupportRequests(client, categoryIds, user) {
     `insert into public.support_requests
        (user_id, requester_name, contact_phone, contact_email, location_city, location_district,
         category_id, title, description, amount_requested, status, consent, created_at)
-     values ($1, 'Kavin Raj (Demo)', '+91 90000 00001', 'user@annai-demo.org', 'Tiruvannamalai', 'Tiruvannamalai',
+     values ($1, 'Kavin Raj (Demo)', '+91 90000 00001', 'user@inai-demo.org', 'Tiruvannamalai', 'Tiruvannamalai',
              $2, '[DEMO] School cycle for a Class 10 student',
              'DEMO DATA. Sample request used for development: a student travelling 6 km to school each day needs a cycle to attend regularly. No real person is represented.',
              9500, 'under_review', true, now() - interval '2 days')`,
@@ -561,13 +561,13 @@ async function seedNotifications(client, user) {
   await client.query(
     `insert into public.notifications (user_id, title_en, title_ta, body_en, body_ta, link, type)
      values
-       ($1, 'Welcome to the ANNAI demo', 'அன்னை மாதிரி பயன்பாட்டிற்கு வருக',
+       ($1, 'Welcome to the INAI demo', 'இணை மாதிரி பயன்பாட்டிற்கு வருக',
         'This workspace includes clearly labelled demo data for development and testing.',
         'இந்த செயல்பாட்டில் வளர்ச்சி மற்றும் சோதனைக்கான மாதிரித் தரவு குறிக்கப்பட்டுள்ளது.',
         '/dashboard/requests', 'demo_seed'),
        ($1, 'Support request updated', 'உதவி கோரிக்கை புதுப்பிக்கப்பட்டது',
-        'Your demo request is under review by the ANNAI team.',
-        'உங்கள் மாதிரி கோரிக்கை ANNAI குழுவால் மதிப்பாய்வு செய்யப்படுகிறது.',
+        'Your demo request is under review by the INAI team.',
+        'உங்கள் மாதிரி கோரிக்கை இணை குழுவால் மதிப்பாய்வு செய்யப்படுகிறது.',
         '/dashboard/requests', 'demo_seed')`,
     [user.id],
   );

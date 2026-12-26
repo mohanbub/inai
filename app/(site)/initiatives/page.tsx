@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Search, X } from "lucide-react";
-import { InitiativeCard } from "@/components/annai/initiative-card";
-import { PageHeader } from "@/components/annai/page-header";
+import { InitiativeCard } from "@/components/inai/initiative-card";
+import { PageHeader } from "@/components/inai/page-header";
 import { Button } from "@/components/ui/button";
 import { getI18n, pick } from "@/lib/i18n";
 import {

@@ -3,7 +3,7 @@ import { ta } from "./ta";
 
 export const LOCALES = ["en", "ta"] as const;
 export type Locale = (typeof LOCALES)[number];
-export const LOCALE_COOKIE = "annai_locale";
+export const LOCALE_COOKIE = "inai_locale";
 export const DEFAULT_LOCALE: Locale = "en";
 
 export type { TranslationKey };

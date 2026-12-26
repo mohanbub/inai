@@ -4,7 +4,7 @@ import {
   markAllNotificationsRead,
   markNotificationRead,
 } from "@/app/actions/notifications";
-import { SubmitButton } from "@/components/annai/submit-button";
+import { SubmitButton } from "@/components/inai/submit-button";
 import { DashboardHeading, EmptyState } from "@/components/dashboard/ui";
 import { requireUser } from "@/lib/auth";
 import { formatDate, getI18n, pick } from "@/lib/i18n";

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BellRing } from "lucide-react";
-import { StatusBadge } from "@/components/annai/status-badge";
+import { StatusBadge } from "@/components/inai/status-badge";
 import { DashboardHeading, StatCard } from "@/components/dashboard/ui";
 import { Button } from "@/components/ui/button";
 import { requireUser } from "@/lib/auth";

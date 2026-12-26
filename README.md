@@ -1,6 +1,6 @@
-# ANNAI — Technology for Community. Impact for Everyone.
+# INAI — Technology for Community. Impact for Everyone.
 
-ANNAI is a full-stack MVP for a hybrid social enterprise piloting in **Tiruvannamalai, Tamil Nadu**. It connects people who need community assistance with individuals and organisations ready to support them, and keeps every request, initiative, contribution and report on a transparent, auditable record.
+INAI is a full-stack MVP for a hybrid social enterprise piloting in **Tiruvannamalai, Tamil Nadu**. It connects people who need community assistance with individuals and organisations ready to support them, and keeps every request, initiative, contribution and report on a transparent, auditable record.
 
 - **Stack:** Next.js 16 (App Router, Server Actions) · TypeScript · Tailwind CSS v4 · shadcn/ui · Supabase (Postgres, Auth, Storage, RLS) · Vercel
 - **Languages:** English and Tamil (cookie-based locale, full dictionary, Tamil font fallback, bilingual DB content)
@@ -52,7 +52,7 @@ app/
   actions/           Server Actions (auth, profile, support, donations, organization, admin, …)
   api/payments/webhook/  signed payment notification endpoint
 components/
-  annai/             header, footer, cards, badges, nav, language switcher …
+  inai/              header, footer, cards, badges, nav, language switcher …
   dashboard/         sidebar/mobile navigation, panels, stat cards
   forms/             client forms (useActionState) for each workflow
   ui/                shadcn/ui primitives
@@ -97,10 +97,10 @@ npm run dev                       # http://localhost:3000
 
 | Role | Email |
 | --- | --- |
-| Administrator | `admin@annai-demo.org` |
-| Organisation (Meenakshi Trust) | `org1@annai-demo.org` |
-| Organisation (Annamalai Collective) | `org2@annai-demo.org` |
-| Registered user | `user@annai-demo.org` |
+| Administrator | `admin@inai-demo.org` |
+| Organisation (Meenakshi Trust) | `org1@inai-demo.org` |
+| Organisation (Annamalai Collective) | `org2@inai-demo.org` |
+| Registered user | `user@inai-demo.org` |
 
 All four accounts are pre-confirmed, and re-running the seed refreshes their password to the current `DEMO_SEED_PASSWORD`, so the printed password always works. Never reuse these demo credentials in production — delete or disable the demo accounts before the platform goes live.
 
@@ -147,7 +147,7 @@ Supabase email confirmation is ON by default. New sign-ups receive a confirmatio
 
 ### Webhook contract (when a gateway is configured)
 
-Set `PAYMENT_PROVIDER` (e.g. `razorpay`), `PAYMENT_WEBHOOK_SECRET` (16+ chars), optional `PAYMENT_SIGNATURE_HEADER` (default `x-annai-signature`).
+Set `PAYMENT_PROVIDER` (e.g. `razorpay`), `PAYMENT_WEBHOOK_SECRET` (16+ chars), optional `PAYMENT_SIGNATURE_HEADER` (default `x-inai-signature`).
 
 `POST /api/payments/webhook` with body:
 
@@ -177,7 +177,7 @@ Run migrations with `npm run db:apply` (uses `POSTGRES_URL_NON_POOLING`, records
 
 ## 6. Localisation
 
-- Locale is stored in the `annai_locale` cookie and mirrored to `profiles.locale`.
+- Locale is stored in the `inai_locale` cookie and mirrored to `profiles.locale`.
 - `lib/i18n/en.ts` and `lib/i18n/ta.ts` hold the full interface dictionary with an enforced key parity test.
 - Bilingual database columns (`*_en`, `*_ta`) are selected with `pick(locale, …)`.
 - `Noto Sans Tamil` is loaded as a fallback face so Tamil renders correctly alongside the Latin display/body fonts.

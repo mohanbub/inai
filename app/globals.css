@@ -48,7 +48,7 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* ANNAI palette — deep navy trust, teal action, warm orange for community warmth.
+/* INAI palette — deep navy trust, teal action, warm orange for community warmth.
    Every foreground/background pair is chosen to clear WCAG AA. */
 :root {
   --background: #f8fafc;

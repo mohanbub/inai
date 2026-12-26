@@ -28,11 +28,11 @@ describe("payment configuration", () => {
     const config = getPaymentConfig({
       PAYMENT_PROVIDER: "Razorpay",
       PAYMENT_WEBHOOK_SECRET: SECRET,
-      PAYMENT_SIGNATURE_HEADER: "X-AnnaI-Signature",
+      PAYMENT_SIGNATURE_HEADER: "X-INAI-Signature",
     });
     expect(config.configured).toBe(true);
     expect(config.provider).toBe("razorpay");
-    expect(config.signatureHeader).toBe("x-annai-signature");
+    expect(config.signatureHeader).toBe("x-inai-signature");
   });
 });
 

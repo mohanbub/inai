@@ -2,10 +2,10 @@ import Link from "next/link";
 import { getSession } from "@/lib/auth";
 import { getI18n } from "@/lib/i18n";
 import { Button } from "@/components/ui/button";
-import { LocaleSwitcher } from "@/components/annai/locale-switcher";
-import { Logo } from "@/components/annai/logo";
-import { MobileNav } from "@/components/annai/mobile-nav";
-import { NavLinks } from "@/components/annai/nav-links";
+import { LocaleSwitcher } from "@/components/inai/locale-switcher";
+import { Logo } from "@/components/inai/logo";
+import { MobileNav } from "@/components/inai/mobile-nav";
+import { NavLinks } from "@/components/inai/nav-links";
 
 export async function SiteHeader() {
   const { t } = await getI18n();

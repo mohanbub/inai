@@ -1,4 +1,4 @@
-# ANNAI launch checklist
+# INAI launch checklist
 
 Work top to bottom. Items in **bold** block the launch; the rest should be done
 before inviting the public. Related guides: [ADMIN_BOOTSTRAP.md](ADMIN_BOOTSTRAP.md)
@@ -17,7 +17,7 @@ and [README](../README.md) (sections 3, 4, 8).
 - [ ] **Migrations applied** to the production database: `npm run db:apply` with the production `POSTGRES_URL_NON_POOLING`. Creates 15 tables, RLS policies, triggers, functions, the private `documents` bucket and default `platform_settings`.
 - [ ] **Auth → URL Configuration**: Site URL is the production origin; Redirect URLs include `https://<your-domain>/auth/callback` (plus any preview domains you use).
 - [ ] **Auth → Email**: Confirm email is ON; custom SMTP is configured. Supabase's built-in SMTP is rate-limited and not suitable for public sign-up or password resets.
-- [ ] Auth → Users contains no `@annai-demo.org` accounts (see step 3).
+- [ ] Auth → Users contains no `@inai-demo.org` accounts (see step 3).
 - [ ] Storage → `documents` bucket exists and is private.
 - [ ] Supabase backups / point-in-time recovery enabled, and the recovery window is written down.
 
@@ -28,7 +28,7 @@ Run these with **production** credentials loaded in your shell (see
 
 - [ ] `npm run demo:purge` — dry run lists only the 4 demo accounts and demo rows.
 - [ ] `npm run demo:purge -- --execute` — removes demo accounts, demo content, their audit logs and storage objects. Categories and platform settings stay.
-- [ ] Verify: Authentication → Users shows 0 `@annai-demo.org` users; public pages show no **Demo data** badge and no initiatives.
+- [ ] Verify: Authentication → Users shows 0 `@inai-demo.org` users; public pages show no **Demo data** badge and no initiatives.
 - [ ] Primary admin signs up on the production site (`/auth/sign-up`) with a monitored organisation mailbox and confirms the email.
 - [ ] `npm run admin:promote -- admin@yourorg.org` — check the printed Supabase project reference is production. The account lands on `/dashboard/admin` and the audit log shows the role update.
 - [ ] A **second** trusted admin is added from **Admin → Users** (admins cannot change their own role, so one admin is a single point of failure).

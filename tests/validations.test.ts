@@ -35,7 +35,7 @@ describe("auth schemas", () => {
   it("requires an 8 character password on sign up", () => {
     const result = signupSchema.safeParse({
       full_name: "Kavin Raj",
-      email: "kavin@annai-demo.org",
+      email: "kavin@inai-demo.org",
       password: "short",
     });
     expect(result.success).toBe(false);
@@ -47,7 +47,7 @@ describe("support request schema", () => {
   const base = {
     requester_name: "Kavin Raj",
     contact_phone: "+91 90000 00001",
-    contact_email: "kavin@annai-demo.org",
+    contact_email: "kavin@inai-demo.org",
     location_city: "Tiruvannamalai",
     location_district: "Tiruvannamalai",
     category_id: UUID,
@@ -93,7 +93,7 @@ describe("pledge schema", () => {
     initiative_id: UUID,
     amount: "500",
     donor_name: "Kavin Raj",
-    donor_email: "kavin@annai-demo.org",
+    donor_email: "kavin@inai-demo.org",
     donor_type: "individual",
     anonymous: "on",
   };
@@ -134,7 +134,7 @@ describe("initiative and organisation schemas", () => {
   it("rejects a website without scheme", () => {
     const result = organizationSchema.safeParse({
       name: "Meenakshi Trust",
-      contact_email: "contact@annai-demo.org",
+      contact_email: "contact@inai-demo.org",
       contact_phone: "+91 4175 000001",
       city: "Tiruvannamalai",
       district: "Tiruvannamalai",
@@ -164,7 +164,7 @@ describe("report and contact schemas", () => {
   it("requires a readable contact message", () => {
     const result = contactSchema.safeParse({
       name: "Kavin Raj",
-      email: "kavin@annai-demo.org",
+      email: "kavin@inai-demo.org",
       subject: "Partnership",
       message: "short",
     });

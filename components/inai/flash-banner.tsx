@@ -1,5 +1,5 @@
 import { getI18n, type TranslationKey } from "@/lib/i18n";
-import { FormAlert } from "@/components/annai/form-alert";
+import { FormAlert } from "@/components/inai/form-alert";
 
 const errorKeys: Record<string, TranslationKey> = {
   invalid: "common.invalid",

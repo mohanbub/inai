@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FileText, Info } from "lucide-react";
-import { PageHeader } from "@/components/annai/page-header";
+import { PageHeader } from "@/components/inai/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import {
@@ -23,7 +23,7 @@ import { createClient } from "@/lib/supabase/server";
 export const metadata: Metadata = {
   title: "Transparency",
   description:
-    "Published reports, initiative progress and verified contribution records from the ANNAI platform.",
+    "Published reports, initiative progress and verified contribution records from the INAI platform.",
 };
 
 export default async function TransparencyPage() {

@@ -9,5 +9,5 @@ export function slugify(input: string): string {
 }
 
 export function uniqueSlug(input: string, suffix: string): string {
-  return `${slugify(input)}-${suffix.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 6) || "annai"}`;
+  return `${slugify(input)}-${suffix.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 6) || "inai"}`;
 }

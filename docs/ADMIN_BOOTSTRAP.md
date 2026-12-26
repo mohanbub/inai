@@ -1,6 +1,6 @@
 # Bootstrap the first real administrator
 
-ANNAI ships with four demo accounts. The demo admin is **not** a production
+INAI ships with four demo accounts. The demo admin is **not** a production
 administrator. This guide creates the first real admin safely, after the demo
 accounts have been removed and before the platform opens to the public.
 
@@ -25,7 +25,7 @@ RPC enforces the rules.
    ```bash
    npm run demo:purge -- --execute   # targets whatever env is loaded
    ```
-   If you skipped the purge, do it now — a leftover `admin@annai-demo.org`
+   If you skipped the purge, do it now — a leftover `admin@inai-demo.org`
    with a known password would be a back door.
 3. You can run a command locally with the **production** `POSTGRES_URL_NON_POOLING`
    and `NEXT_PUBLIC_SUPABASE_URL` exported. For example:
@@ -62,7 +62,7 @@ The script:
 
 - prints the Supabase project it is about to change — check it is your
   production project, not a preview;
-- refuses demo addresses (`@annai-demo.org`);
+- refuses demo addresses (`@inai-demo.org`);
 - verifies the account exists and its email is confirmed;
 - sets `profiles.role = 'admin'` inside a transaction using the same
   privilege guard as the admin RPC;
@@ -131,7 +131,7 @@ Confirm the row count is `1` before committing.
 - [ ] `npm run demo:purge` reported all demo accounts and DEMO DATA removed.
 - [ ] At least two real admin accounts exist, each with its own confirmed
       mailbox and unique password in a password manager.
-- [ ] No `@annai-demo.org` account appears in Authentication → Users.
+- [ ] No `@inai-demo.org` account appears in Authentication → Users.
 - [ ] Supabase email confirmation is ON and SMTP sending works (Authentication
       → Providers → Email).
 - [ ] Production env vars live only in Vercel; `.env*.local` files are never

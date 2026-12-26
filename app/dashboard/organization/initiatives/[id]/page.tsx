@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ExternalLink, FileText } from "lucide-react";
 import { uploadInitiativeDocumentAction } from "@/app/actions/organization";
-import { StatusBadge } from "@/components/annai/status-badge";
+import { StatusBadge } from "@/components/inai/status-badge";
 import { DashboardHeading, Panel } from "@/components/dashboard/ui";
 import { DocumentUploadForm } from "@/components/forms/document-upload-form";
 import { InitiativeForm } from "@/components/forms/initiative-form";

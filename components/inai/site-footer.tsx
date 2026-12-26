@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getI18n } from "@/lib/i18n";
-import { Logo } from "@/components/annai/logo";
+import { Logo } from "@/components/inai/logo";
 
 function FooterColumn({
   title,

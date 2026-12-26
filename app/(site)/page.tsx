@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
-import { CategoryIcon } from "@/components/annai/category-icon";
-import { InitiativeCard } from "@/components/annai/initiative-card";
+import { CategoryIcon } from "@/components/inai/category-icon";
+import { InitiativeCard } from "@/components/inai/initiative-card";
 import { Button } from "@/components/ui/button";
 import { getI18n, pick } from "@/lib/i18n";
 import {
@@ -101,7 +101,7 @@ export default async function HomePage() {
                 {t("home.hero.ledgerTitle")}
               </h2>
               <span className="font-mono text-[0.65rem] tracking-[0.16em] text-primary-foreground/50 uppercase">
-                ANNAI
+                INAI
               </span>
             </div>
             <p className="mt-1 text-sm text-primary-foreground/70">

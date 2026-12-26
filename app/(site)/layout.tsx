@@ -1,5 +1,5 @@
-import { SiteFooter } from "@/components/annai/site-footer";
-import { SiteHeader } from "@/components/annai/site-header";
+import { SiteFooter } from "@/components/inai/site-footer";
+import { SiteHeader } from "@/components/inai/site-header";
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
