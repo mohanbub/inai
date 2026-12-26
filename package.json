@@ -10,6 +10,7 @@
     "db:apply": "node scripts/db-apply.mjs",
     "seed": "node scripts/seed.mjs",
     "demo:purge": "node scripts/purge-demo.mjs",
+    "admin:promote": "node scripts/bootstrap-admin.mjs",
     "test": "vitest run",
     "typecheck": "next typegen && tsc --noEmit"
   },

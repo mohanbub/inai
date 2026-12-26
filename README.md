@@ -111,12 +111,13 @@ npm run demo:purge                 # dry run: lists everything that would be rem
 npm run demo:purge -- --execute    # removes demo accounts, DEMO DATA and their audit logs
 ```
 
-The purge aborts if any record that is **not** flagged `is_demo` references a demo account, so real data is never silently deleted. After the purge no administrator exists — sign up a real account and promote it once:
+The purge aborts if any record that is **not** flagged `is_demo` references a demo account, so real data is never silently deleted. After the purge no administrator exists — sign up a real confirmed account, then bootstrap it as the first admin:
 
-```sql
-select set_config('annai.privileged', 'on', true);
-update public.profiles set role = 'admin' where id = '<user-id>';
+```bash
+npm run admin:promote -- admin@yourorg.org
 ```
+
+Step-by-step instructions, the SQL-editor alternative, recovery and the security checklist are in **[docs/ADMIN_BOOTSTRAP.md](docs/ADMIN_BOOTSTRAP.md)**.
 
 Every seeded initiative, donation, report and request is marked `is_demo = true` and displays a **Demo data** badge. No figure on the site claims to be real community activity.
 
