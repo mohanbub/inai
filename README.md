@@ -102,6 +102,8 @@ npm run dev                       # http://localhost:3000
 | Organisation (Annamalai Collective) | `org2@annai-demo.org` |
 | Registered user | `user@annai-demo.org` |
 
+All four accounts are pre-confirmed, and re-running the seed refreshes their password to the current `DEMO_SEED_PASSWORD`, so the printed password always works. Never reuse these demo credentials in production — delete or disable the demo accounts before the platform goes live.
+
 Every seeded initiative, donation, report and request is marked `is_demo = true` and displays a **Demo data** badge. No figure on the site claims to be real community activity.
 
 ### Email confirmation

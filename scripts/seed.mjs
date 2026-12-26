@@ -340,7 +340,14 @@ async function ensureUsers(client) {
       user = data.user;
       console.log(`created user ${spec.email}`);
     } else {
-      console.log(`user exists  ${spec.email}`);
+      const { error } = await admin.auth.admin.updateUserById(user.id, {
+        password,
+        email_confirm: true,
+      });
+      if (error) {
+        throw new Error(`updateUser ${spec.email}: ${error.message}`);
+      }
+      console.log(`user exists  ${spec.email} (password refreshed)`);
     }
     result[spec.key] = user;
   }
