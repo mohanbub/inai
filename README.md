@@ -104,6 +104,20 @@ npm run dev                       # http://localhost:3000
 
 All four accounts are pre-confirmed, and re-running the seed refreshes their password to the current `DEMO_SEED_PASSWORD`, so the printed password always works. Never reuse these demo credentials in production — delete or disable the demo accounts before the platform goes live.
 
+### Removing demo accounts before launch
+
+```bash
+npm run demo:purge                 # dry run: lists everything that would be removed
+npm run demo:purge -- --execute    # removes demo accounts, DEMO DATA and their audit logs
+```
+
+The purge aborts if any record that is **not** flagged `is_demo` references a demo account, so real data is never silently deleted. After the purge no administrator exists — sign up a real account and promote it once:
+
+```sql
+select set_config('annai.privileged', 'on', true);
+update public.profiles set role = 'admin' where id = '<user-id>';
+```
+
 Every seeded initiative, donation, report and request is marked `is_demo = true` and displays a **Demo data** badge. No figure on the site claims to be real community activity.
 
 ### Email confirmation

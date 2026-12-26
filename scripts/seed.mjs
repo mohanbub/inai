@@ -7,6 +7,7 @@ import { randomBytes } from "node:crypto";
 import dotenv from "dotenv";
 import pg from "pg";
 import { createClient } from "@supabase/supabase-js";
+import { DEMO_USERS } from "./demo-accounts.mjs";
 
 dotenv.config({ path: ".env.development.local", quiet: true });
 dotenv.config({ path: ".env", quiet: true });
@@ -35,33 +36,6 @@ const pool = new pg.Pool({
 const admin = createClient(SUPABASE_URL, SERVICE_KEY, {
   auth: { persistSession: false, autoRefreshToken: false },
 });
-
-const DEMO_USERS = [
-  {
-    key: "admin",
-    email: "admin@annai-demo.org",
-    full_name: "ANNAI Demo Admin",
-    role: "admin",
-  },
-  {
-    key: "org1",
-    email: "org1@annai-demo.org",
-    full_name: "Meenakshi Trust Coordinator",
-    role: "organization",
-  },
-  {
-    key: "org2",
-    email: "org2@annai-demo.org",
-    full_name: "Annamalai Collective Coordinator",
-    role: "organization",
-  },
-  {
-    key: "user",
-    email: "user@annai-demo.org",
-    full_name: "Kavin Raj (Demo)",
-    role: "user",
-  },
-];
 
 const CATEGORIES = [
   {
